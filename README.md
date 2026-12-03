@@ -17,3 +17,5 @@ Per convertire un attributo ezbinary usare script:
 ```
 $ php extension/ocmultibinary/bin/php/convert_from_ezbinary.php --class=CLASSE --attribute=ATTRIBUTO
 ```
+
+**Official status:** Officially Approved for Exponential 6.

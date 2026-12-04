@@ -6,7 +6,7 @@ class OCMultiBinaryInfo
     {
         return array(
             'Name' => "eZ Publish ocmultibinary extension",
-            'Version' => "3.2.11",
+            'Version' => "3.2.12",
             'Official status' => "Approved",
             'Copyright' => "Copyright (C) 2010 OpenContent",
             'Author' => "OpenContent",

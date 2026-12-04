@@ -1,6 +1,6 @@
 {
-    "name": "opencontent/ocmultibinary-ls",
-    "description": "Opencontent Multibinary eZPublish Legacy Datatype",
+    "name": "se7enxweb/ocmultibinary",
+    "description": "An Exponential datatype that stores multiple files in one attribute.",
     "type": "exponential-extension",
     "authors": [        
         {

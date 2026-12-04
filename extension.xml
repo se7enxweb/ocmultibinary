@@ -2,7 +2,7 @@
 <extension name="ocmultibinary">
     <metadata>
         <name>ocmultibinary</name>
-        <version>3.2.11</version>
+        <version>3.2.12</version>
         <status>approved</status>
         <copyright>Copyright (C) OpencontentCoop; Copyright (C) 2026 7x</copyright>
         <license>as stated by the original authors</license>
